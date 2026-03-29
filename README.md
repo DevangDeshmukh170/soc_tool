@@ -115,9 +115,6 @@ Automatically applied based on pulse titles:
 - `phishing`: Phishing-related IOCs
 - `c2`: Command and Control IOCs
 
-## Screenshots
-
-*[Add screenshots of the dashboard here]*
 
 ## Future Improvements
 
