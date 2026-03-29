@@ -1,5 +1,5 @@
 from fastapi import APIRouter
-from database.db import iocs_collection
+from ..database.db import iocs_collection
 from collections import Counter
 
 router = APIRouter()

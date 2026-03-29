@@ -1,6 +1,6 @@
-from collectors.otx import fetch_otx_pulses
-from services.tagging import tag_ioc
-from database.db import iocs_collection
+from ..collectors.otx import fetch_otx_pulses
+from ..services.tagging import tag_ioc
+from ..database.db import iocs_collection
 import logging
 
 logger = logging.getLogger(__name__)

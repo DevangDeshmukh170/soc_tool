@@ -1,6 +1,11 @@
 import schedule
 import time
-from services.ingestion import ingest_iocs
+import sys
+sys.path.append('.')
+import os
+from dotenv import load_dotenv
+load_dotenv()
+from app.services.ingestion import ingest_iocs
 import logging
 
 logging.basicConfig(level=logging.INFO)
